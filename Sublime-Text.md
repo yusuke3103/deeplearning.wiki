@@ -1,17 +1,16 @@
 # Installed Package
 
 * Python Flake8 Lint<BR>
-コーディング規約チェック
+コーディング規約チェック<BR>
 
-* All Autocomplete
-補完強化
+* All Autocomplete<BR>
+補完強化<BR>
 
-* SublimeREPL
-対話型実行環境
+* SublimeREPL<BR>
+対話型実行環境<BR>
 
-
-# Other
-1. Setting
-Tools→build system→Python
-2. Execute
-cmd + b
+# Other<BR>
+1. Setting<BR>
+Tools→build system→Python<BR>
+2. Execute<BR>
+cmd + b<BR>
