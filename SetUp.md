@@ -10,3 +10,6 @@
 
 4. TensorFlow<BR>
 `pip install tensorflow`
+
+5. ANACONDA<BR>
+[https://www.anaconda.com](https://www.anaconda.com)
