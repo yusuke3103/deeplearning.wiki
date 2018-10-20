@@ -1,8 +1,8 @@
-Python 3
+* Python 3
 <BR>
 [https://www.python.org](https://www.python.org)
 <BR>
-Keras
+* Keras
 <BR>
 [https://keras.io/ja/](https://keras.io/ja/)
 <BR>
