@@ -20,3 +20,6 @@ c.NotebookApp.password = 'sha1:*******************************' ← Past<BR>
 
 ### 4. Jupyter Start
 `$ jupyter notebook`
+
+### 5. Access Browser
+http://localhost:8080
