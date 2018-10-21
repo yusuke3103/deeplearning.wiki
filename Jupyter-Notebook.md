@@ -1,5 +1,3 @@
-# Jupyter Notebook
-
 ### 1. Anaconda Install
 https://www.anaconda.com/download/
 
